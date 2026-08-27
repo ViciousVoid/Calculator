@@ -1,0 +1,63 @@
+    button{
+      margin-top: 10px;
+      margin-left: 4px;
+    }
+
+    .dashboard{
+      height: 50px;
+      background-color: black;
+      color: white;
+      border: none;
+      width: 250px;
+      font-size: 28px;
+      font-family: arial;
+      margin-bottom: 0px;
+      
+    }
+
+    body{
+      background-color: black;
+      padding-left: 20px;
+      padding-top: 20px;
+      height: 600px;
+    }
+
+    .numbers{
+      background-color: rgb(40, 40, 40);
+      border: none;
+      border-radius: 100px;
+      color: white;
+      height: 60px;
+      width: 60px;
+      vertical-align: middle;
+      font-weight: bold;
+      font-size: 20px;
+      font-family: arial;
+    }
+
+    
+
+    .numbers-clear{
+      background-color: rgb(40, 40, 40);
+      border: none;
+      border-radius: 100px;
+      color: white;
+      height: 60px;
+      width: 60px;
+      vertical-align: middle;;
+      font-size: 20px;
+      font-family: arial;
+    }
+
+    .symbols{
+      background-color: rgb(212, 150, 7);
+      border: none;
+      border-radius: 100px;
+      color: white;
+      height: 60px;
+      width: 60px;
+      vertical-align: middle;
+      font-size: 20px;
+      font-family: arial;
+      
+    }
